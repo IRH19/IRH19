@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/iftiak"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/iftiak-rumman-hossain-53b481154"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:irhnibirjr@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge" alt="Email me"></a>
   <a href="https://github.com/IRH19?tab=repositories"><img src="https://img.shields.io/badge/Projects-Browse-7C3AED?style=for-the-badge" alt="Browse my projects"></a>
   <img src="https://img.shields.io/badge/Open_to-AI_%26_Cloud_roles-FF9900?style=for-the-badge" alt="Open to AI and Cloud roles">
 </p>
@@ -89,4 +90,4 @@ I lead a team of five and own the judge and compute design. We compared a tradit
 
 ## 🤝 Let's Connect
 
-I'd love to talk about AI engineering, cloud architecture or graduate roles. The best place to reach me is [**LinkedIn**](https://www.linkedin.com/in/iftiak).
+I'd love to talk about AI engineering, cloud architecture or graduate roles. Email me at [irhnibirjr@gmail.com](mailto:irhnibirjr@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/iftiak-rumman-hossain-53b481154).
