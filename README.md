@@ -77,7 +77,6 @@ I lead a team of five and own the judge and compute design. We compared a tradit
 ## 📈 GitHub Overview
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IRH19&theme=tokyonight" width="98%" alt="My GitHub contributions over the last year">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IRH19&theme=tokyonight" width="48%" alt="My top languages by repository">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IRH19&theme=tokyonight" width="48%" alt="My top languages by commit">
 </p>
